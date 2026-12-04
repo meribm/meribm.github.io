@@ -1,0 +1,46 @@
+IMAGE CREDITS — A Little Journal
+=================================
+
+All photographs used by the remaining pages are from Pexels and are used under the Pexels License.
+Pexels License: https://www.pexels.com/license/
+
+Files used by the site
+----------------------
+
+img/journal-still-life.jpg
+  Title:  Vintage Still Life with Books and Dried Flowers
+  Source: Pexels
+  URL:    https://www.pexels.com/photo/vintage-still-life-with-books-and-dried-flowers-35276502/
+  Used in: index.html
+
+img/about-books.jpg
+  Title:  Open Books and History Papers
+  Source: Pexels
+  URL:    https://www.pexels.com/photo/open-books-and-history-papers-8546110/
+  Used in: about.html — Between the pages
+
+img/about-music.jpg
+  Title:  Vintage Music-themed Flat Lay with Sheet Music and Dried Flowers
+  Source: Pexels
+  URL:    https://www.pexels.com/photo/vintage-music-themed-flat-lay-with-sheet-music-and-dried-flowers-38135311/
+  Used in: about.html — Songs for the soul
+
+img/about-flowers.jpg
+  Title:  Elegant Peonies in a Vase with Vintage Camera
+  Source: Pexels
+  URL:    https://www.pexels.com/photo/elegant-peonies-in-a-vase-with-vintage-camera-37858149/
+  Used in: about.html — In bloom
+
+img/about-sweets.jpg
+  Title:  Vintage Decorated Cake with Floral Design and Candles
+  Source: Pexels
+  URL:    https://www.pexels.com/photo/vintage-decorated-cake-with-floral-design-and-candles-31009129/
+  Used in: about.html — Sweet little things
+
+img/about-places.jpg
+  Title:  A globe sits on top of a map with a camera
+  Source: Pexels
+  URL:    https://www.pexels.com/photo/a-globe-sits-on-top-of-a-map-with-a-camera-17168599/
+  Used in: about.html — Places I dream of
+
+Only the images listed above are used by the remaining pages.

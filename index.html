@@ -1,13 +1,208 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-    <title>Meribel</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A Little Journal — by Meribel</title>
+  <meta name="description" content="A Little Journal is Meribel's personal corner of the internet — a small collection of books, flowers, long walks and moments spent with the people she loves.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=block">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap">
+  <link rel="stylesheet" href="css/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <h1>Welcome to my website!</h1>
-    <ul>
-        <li>Domain registered through Namecheap</li>
-        <li>Website hosted using GitHub Pages</li>
-    </ul>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===================== Header ===================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="A Little Journal — home">
+        <svg class="nib" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="7.4" r="3"></circle>
+          <circle cx="16.6" cy="12" r="3"></circle>
+          <circle cx="12" cy="16.6" r="3"></circle>
+          <circle cx="7.4" cy="12" r="3"></circle>
+          <circle cx="12" cy="12" r="1.8" fill="currentColor" stroke="none"></circle>
+        </svg>
+        <span class="brand-copy">
+          <span class="brand-name">A Little Journal</span>
+          <span class="brand-sub">by Meribel</span>
+        </span>
+      </a>
+
+      <nav class="nav-primary" id="navPrimary" aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="#about" aria-current="page">Home</a></li>
+          <li><a href="about.html">About Me</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navPrimary">
+        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===================== Welcome ===================== -->
+    <section class="intro" id="about" aria-labelledby="intro-title">
+      <div class="wrap intro-grid">
+        <div class="intro-copy reveal">
+          <p class="intro-hello">A personal journal · by Meribel</p>
+          <h1 id="intro-title">Welcome to my little corner of the internet.</h1>
+          <p class="intro-bio">
+            I'm Meribel, a person who finds happiness in the little things: a good book,
+            fresh flowers, long walks and moments spent with the people I love.
+            This is a little collection of things that make me, me.
+          </p>
+          <div class="intro-actions">
+            <a class="btn-line" href="#little-things">See the little things</a>
+          </div>
+        </div>
+        <figure class="portrait reveal">
+          <img src="img/journal-still-life.jpg" alt="Vintage still life with books and dried flowers" width="1600" height="2400" loading="eager">
+          <figcaption>Books, flowers and quiet moments</figcaption>
+        </figure>
+      </div>
+      <div class="flourish" aria-hidden="true">
+        <svg viewBox="0 0 240 28" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M8 14h84"></path>
+          <path d="M148 14h84"></path>
+          <circle cx="14" cy="14" r="1.4" fill="currentColor" stroke="none"></circle>
+          <circle cx="226" cy="14" r="1.4" fill="currentColor" stroke="none"></circle>
+          <circle cx="120" cy="14" r="3.4"></circle>
+          <path d="M120 5.5c2.1 2.1 2.1 4.9 0 7-2.1-2.1-2.1-4.9 0-7Z"></path>
+          <path d="M128.5 14c-2.1 2.1-4.9 2.1-7 0 2.1-2.1 4.9-2.1 7 0Z"></path>
+          <path d="M120 22.5c-2.1-2.1-2.1-4.9 0-7 2.1 2.1 2.1 4.9 0 7Z"></path>
+          <path d="M111.5 14c2.1-2.1 4.9-2.1 7 0-2.1 2.1-4.9 2.1-7 0Z"></path>
+          <circle cx="120" cy="14" r="1.1" fill="currentColor" stroke="none"></circle>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ===================== Little things ===================== -->
+    <section class="section" id="little-things" aria-labelledby="things-title">
+      <div class="wrap">
+        <div class="section-head section-head--plain reveal">
+          <p class="kicker">The little things</p>
+          <h2 id="things-title">Things that make me, me</h2>
+          <p class="lede">A small collection of the moments I return to again and again.</p>
+        </div>
+        <div class="topics-grid reveal">
+          <article class="topic">
+            <div class="topic-top"><h3>A good book</h3></div>
+            <p>A story that makes an ordinary afternoon feel larger.</p>
+          </article>
+          <article class="topic">
+            <div class="topic-top"><h3>Fresh flowers</h3></div>
+            <p>A small bunch on the table, changed whenever I can.</p>
+          </article>
+          <article class="topic">
+            <div class="topic-top"><h3>Long walks</h3></div>
+            <p>No destination, just the next corner and the next.</p>
+          </article>
+          <article class="topic">
+            <div class="topic-top"><h3>People I love</h3></div>
+            <p>The conversations, meals and quiet company that fill the week.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Journal page ===================== -->
+    <section class="section journal-section" aria-labelledby="journal-page-title">
+      <div class="wrap">
+        <div class="journal-page reveal">
+          <svg class="journal-botanical journal-botanical--tl" viewBox="0 0 140 140" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 122C34 96 52 74 82 58"></path>
+            <path d="M34 104c-12-2-20-10-22-22 12 2 20 10 22 22Z"></path>
+            <path d="M52 84c-13-1-23-8-27-20 13 1 23 8 27 20Z"></path>
+            <path d="M70 66c-12 2-20 10-22 22 12-2 20-10 22-22Z"></path>
+            <circle cx="104" cy="38" r="3.2"></circle>
+            <circle cx="116" cy="52" r="2.4"></circle>
+            <circle cx="92" cy="24" r="2"></circle>
+          </svg>
+          <svg class="journal-botanical journal-botanical--br" viewBox="0 0 140 140" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 122C34 96 52 74 82 58"></path>
+            <path d="M34 104c-12-2-20-10-22-22 12 2 20 10 22 22Z"></path>
+            <path d="M52 84c-13-1-23-8-27-20 13 1 23 8 27 20Z"></path>
+            <path d="M70 66c-12 2-20 10-22 22 12-2 20-10 22-22Z"></path>
+            <circle cx="104" cy="38" r="3.2"></circle>
+            <circle cx="116" cy="52" r="2.4"></circle>
+            <circle cx="92" cy="24" r="2"></circle>
+          </svg>
+          <header class="journal-head">
+            <h2 id="journal-page-title" class="journal-title">A Page from My Journal</h2>
+            <p class="journal-subtitle">A Quote to Live By</p>
+            <div class="journal-rule" aria-hidden="true"><i></i></div>
+          </header>
+          <blockquote class="journal-quote">
+            <p>“The world will be saved and remade by dreamers.”</p>
+          </blockquote>
+          <p class="journal-credit">Sarah J. Maas — <em>Throne of Glass</em> series</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== Footer ===================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="wrap">
+      <div class="footer-grid footer-grid--simple">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="A Little Journal — home">
+            <svg class="nib" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="7.4" r="3"></circle>
+              <circle cx="16.6" cy="12" r="3"></circle>
+              <circle cx="12" cy="16.6" r="3"></circle>
+              <circle cx="7.4" cy="12" r="3"></circle>
+              <circle cx="12" cy="12" r="1.8" fill="currentColor" stroke="none"></circle>
+            </svg>
+            <span class="brand-copy">
+              <span class="brand-name">A Little Journal</span>
+              <span class="brand-sub">by Meribel</span>
+            </span>
+          </a>
+          <p class="footer-colophon">
+            A personal journal by Meribel — books, flowers, long walks and time with
+            the people I love. Set in <em>Cormorant Garamond</em> and <em>EB Garamond</em>.
+          </p>
+        </div>
+      </div>
+
+      <div class="flourish flourish--tight" aria-hidden="true">
+        <svg viewBox="0 0 240 28" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M8 14h84"></path>
+          <path d="M148 14h84"></path>
+          <circle cx="14" cy="14" r="1.4" fill="currentColor" stroke="none"></circle>
+          <circle cx="226" cy="14" r="1.4" fill="currentColor" stroke="none"></circle>
+          <circle cx="120" cy="14" r="3.4"></circle>
+          <path d="M120 5.5c2.1 2.1 2.1 4.9 0 7-2.1-2.1-2.1-4.9 0-7Z"></path>
+          <path d="M128.5 14c-2.1 2.1-4.9 2.1-7 0 2.1-2.1 4.9-2.1 7 0Z"></path>
+          <path d="M120 22.5c-2.1-2.1-2.1-4.9 0-7 2.1 2.1 2.1 4.9 0 7Z"></path>
+          <path d="M111.5 14c2.1-2.1 4.9-2.1 7 0-2.1 2.1-4.9 2.1-7 0Z"></path>
+          <circle cx="120" cy="14" r="1.1" fill="currentColor" stroke="none"></circle>
+        </svg>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 A Little Journal · by Meribel</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top-float" id="toTop" aria-label="Back to top" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <script src="scripts/vendor/bootstrap.bundle.min.js"></script>
+  <script src="scripts/main.js"></script>
 </body>
 </html>

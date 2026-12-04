@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — A Little Journal</title>
+  <meta name="description" content="Contact Meribel — leave a note through A Little Journal.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=block">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap">
+  <link rel="stylesheet" href="css/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===================== Header ===================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="A Little Journal — home">
+        <svg class="nib" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="7.4" r="3"></circle>
+          <circle cx="16.6" cy="12" r="3"></circle>
+          <circle cx="12" cy="16.6" r="3"></circle>
+          <circle cx="7.4" cy="12" r="3"></circle>
+          <circle cx="12" cy="12" r="1.8" fill="currentColor" stroke="none"></circle>
+        </svg>
+        <span class="brand-copy">
+          <span class="brand-name">A Little Journal</span>
+          <span class="brand-sub">by Meribel</span>
+        </span>
+      </a>
+
+      <nav class="nav-primary" id="navPrimary" aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="index.html#about">Home</a></li>
+          <li><a href="about.html">About Me</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navPrimary">
+        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===================== Contact intro ===================== -->
+    <section class="intro about-intro" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="intro-copy reveal">
+          <p class="intro-hello">A personal journal · by Meribel</p>
+          <h1 id="contact-title">Contact</h1>
+          <p class="intro-bio">
+            If you'd like to say hello, leave a note below. I read everything,
+            though I may answer slowly — this is a little journal, not a busy inbox.
+          </p>
+          <div class="flourish flourish--tight" aria-hidden="true">
+            <svg viewBox="0 0 240 28" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M8 14h84"></path>
+              <path d="M148 14h84"></path>
+              <circle cx="14" cy="14" r="1.4" fill="currentColor" stroke="none"></circle>
+              <circle cx="226" cy="14" r="1.4" fill="currentColor" stroke="none"></circle>
+              <circle cx="120" cy="14" r="3.4"></circle>
+              <path d="M120 5.5c2.1 2.1 2.1 4.9 0 7-2.1-2.1-2.1-4.9 0-7Z"></path>
+              <path d="M128.5 14c-2.1 2.1-4.9 2.1-7 0 2.1-2.1 4.9-2.1 7 0Z"></path>
+              <path d="M120 22.5c-2.1-2.1-2.1-4.9 0-7 2.1 2.1 2.1 4.9 0 7Z"></path>
+              <path d="M111.5 14c2.1-2.1 4.9-2.1 7 0-2.1 2.1-4.9 2.1-7 0Z"></path>
+              <circle cx="120" cy="14" r="1.1" fill="currentColor" stroke="none"></circle>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Contact form ===================== -->
+    <section class="section-sm contact-form-section" aria-labelledby="form-title">
+      <div class="wrap">
+        <div class="contact-card reveal">
+          <p class="kicker">Send a note</p>
+          <h2 id="form-title">Say hello</h2>
+          <p>Tell me what you're reading, where you're walking, or just say hi.</p>
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="contact-field">
+              <label for="contactName">Name</label>
+              <input type="text" id="contactName" name="name" autocomplete="name" required>
+            </div>
+            <div class="contact-field">
+              <label for="contactEmail">Email</label>
+              <input type="email" id="contactEmail" name="email" autocomplete="email" required>
+            </div>
+            <div class="contact-field">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" name="message" required></textarea>
+            </div>
+            <button type="submit">Send note</button>
+            <div class="form-msg" id="contactMsg" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Find me elsewhere ===================== -->
+    <section class="section-sm contact-elsewhere" aria-labelledby="elsewhere-title">
+      <div class="wrap">
+        <div class="elsewhere-panel reveal">
+          <p class="kicker">Contact details</p>
+          <h2 id="elsewhere-title">Find Me Elsewhere</h2>
+          <div class="elsewhere-links">
+            <a class="elsewhere-link" href="mailto:meribelmottus99@gmail.com">
+              <span class="elsewhere-label">Email</span>
+              <span class="elsewhere-value">meribelmottus99@gmail.com</span>
+            </a>
+            <a class="elsewhere-link" href="https://github.com/meribm" target="_blank" rel="noopener noreferrer">
+              <span class="elsewhere-label">GitHub</span>
+              <span class="elsewhere-value">github.com/meribm</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== Footer ===================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="wrap">
+      <div class="footer-grid footer-grid--simple">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="A Little Journal — home">
+            <svg class="nib" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="7.4" r="3"></circle>
+              <circle cx="16.6" cy="12" r="3"></circle>
+              <circle cx="12" cy="16.6" r="3"></circle>
+              <circle cx="7.4" cy="12" r="3"></circle>
+              <circle cx="12" cy="12" r="1.8" fill="currentColor" stroke="none"></circle>
+            </svg>
+            <span class="brand-copy">
+              <span class="brand-name">A Little Journal</span>
+              <span class="brand-sub">by Meribel</span>
+            </span>
+          </a>
+          <p class="footer-colophon">
+            A personal journal by Meribel — books, flowers, long walks and time with
+            the people I love. Set in <em>Cormorant Garamond</em> and <em>EB Garamond</em>.
+          </p>
+        </div>
+      </div>
+
+      <div class="flourish flourish--tight" aria-hidden="true">
+        <svg viewBox="0 0 240 28" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M8 14h84"></path>
+          <path d="M148 14h84"></path>
+          <circle cx="14" cy="14" r="1.4" fill="currentColor" stroke="none"></circle>
+          <circle cx="226" cy="14" r="1.4" fill="currentColor" stroke="none"></circle>
+          <circle cx="120" cy="14" r="3.4"></circle>
+          <path d="M120 5.5c2.1 2.1 2.1 4.9 0 7-2.1-2.1-2.1-4.9 0-7Z"></path>
+          <path d="M128.5 14c-2.1 2.1-4.9 2.1-7 0 2.1-2.1 4.9-2.1 7 0Z"></path>
+          <path d="M120 22.5c-2.1-2.1-2.1-4.9 0-7 2.1 2.1 2.1 4.9 0 7Z"></path>
+          <path d="M111.5 14c2.1-2.1 4.9-2.1 7 0-2.1 2.1-4.9 2.1-7 0Z"></path>
+          <circle cx="120" cy="14" r="1.1" fill="currentColor" stroke="none"></circle>
+        </svg>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 A Little Journal · by Meribel</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top-float" id="toTop" aria-label="Back to top" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <script src="scripts/vendor/bootstrap.bundle.min.js"></script>
+  <script src="scripts/main.js"></script>
+</body>
+</html>
